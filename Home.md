@@ -1,3 +1,3 @@
-Welcome to the Kuan_Pang wiki!
+# Kuan's BCB420 wiki
 
-This is an update
+Welcome to the Kuan_Pang wiki!
