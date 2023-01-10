@@ -1,12 +1,15 @@
 # Kuan's BCB420 wiki
 
-## About Me
+## About Me ☕
 
-My name is Kuan Pang. I am in my third year and I am doing Bioinformatics Specialist, Computer Science Major and Statistics Minor.
+My name is Kuan Pang. I am in my 3rd year and I am doing **Bioinformatics** Specialist, **Computer Science** Major and **Statistics** Minor.
 
-My email is: kuan.pang@mail.utoronto.ca
+My email is: `kuan.pang@mail.utoronto.ca`
 
 ## Journal
 
 [[1.Account_setup]]
+
+## Assignments
+
 <!-- add journal entries here -->
