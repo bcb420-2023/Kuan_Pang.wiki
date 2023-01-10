@@ -6,9 +6,7 @@ My name is Kuan Pang. I am in my third year and I am doing Bioinformatics Specia
 
 My email is: kuan.pang@mail.utoronto.ca
 
-
 ## Journal
 
-Todo;
+[label](Account_setup.md)
 <!-- add journal entries here -->
-
