@@ -8,5 +8,5 @@ My email is: kuan.pang@mail.utoronto.ca
 
 ## Journal
 
-[[Account_setup]]
+[[1.Account_setup]]
 <!-- add journal entries here -->
