@@ -12,6 +12,12 @@ My email is: `kuan.pang@mail.utoronto.ca`
 
 [[2.Docker]]
 
+[[3.Dataset_selection]]
+
+[[4.A1]]
+
+
+
 ## Assignments
 
 <!-- add journal entries here -->
