@@ -18,6 +18,10 @@ My email is: `kuan.pang@mail.utoronto.ca`
 
 [[5.Annotation_sources]]
 
+[[6.G_Profiler]]
+
+[[7.A2]]
+
 
 
 ## Assignments
