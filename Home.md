@@ -22,6 +22,8 @@ My email is: `kuan.pang@mail.utoronto.ca`
 
 [[7.A2]]
 
+[[8.GSEA]]
+
 
 
 ## Assignments
